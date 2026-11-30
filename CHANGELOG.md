@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.5.0](https://github.com/runapi-ai/suno/releases/tag/v0.5.0) - 2026-11-30
+
+### Added
+- Discover Suno Speech generation from a description or an exact script through the current API contract.
+
+### Changed
+- Regenerate the Suno agent skill with only the V6 model family (`suno-v6`, `suno-v6-mini`, `suno-v6-wild`) and update README examples and variant links to `suno-v6`.
+
+
 ## [v0.4.3](https://github.com/runapi-ai/suno/releases/tag/v0.4.3) - 2026-09-16
 
 ### Added
